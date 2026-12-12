@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/readme-header.jpg" alt="webbee header" width="100%"></p>
+
 
 # Webbee Coding test
 
